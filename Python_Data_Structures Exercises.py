@@ -62,6 +62,7 @@ inventory = {
     "bananas": 5,
     "oranges": 8
 }
+
 # Tasks
 # Increase bananas by 3
 # Add "mangoes" with quantity 6
